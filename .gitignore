@@ -1,0 +1,70 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+.claude/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# ── Large data and model artifacts ───────────────────────────────────────────
+
+# Raw datasets (download from Kaggle — see README)
+dataset/
+
+# Generated training CSVs (re-created by create_bert_dataset.py)
+bert_train.csv
+bert_train_1M.csv
+bert_test.csv
+bertweet-large/bert_train.csv
+bertweet-large/bert_test.csv
+
+# GloVe embeddings (download separately — see README)
+glove/
+
+# Fine-tuned model checkpoints and tokenizer artifacts
+fine-tuned-bertweet-large/
+finetuned-bertweet-models/
+results/
+
+# Ensemble artifacts (re-created by train_ensemble.py)
+bert-ensemble/ensemble_model.pth
+bert-ensemble/standard_scaler.pkl
+bert-ensemble/feature_vector_*.csv
+bert-ensemble/test_data.txt
+bert-ensemble/test_data.csv
+
+# Other large intermediate files
+*.npy
+submission.csv
+submission_final.csv
+
+# Cluster output
+nvidia-smi.out
+
+# Portfolio/submission files not part of the public repo
+README_portfolio.md
+Text Sentiment Classification.pdf
+sample_submission.csv
+
+# AI assistant meta-files
+CLAUDE.md
+bertweet-large/Tutorial_Cluster.ipynb
+CIL_Tweet_Sentiment.pdf
